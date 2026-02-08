@@ -2,25 +2,25 @@ import java.util.Objects;
 
 public class Usuario {
     private int idUsuario;
-    private String nombreUsuario;
-    private String apellidoUsuario;
+    private String usuario;
+    private String contrasenia;
 
     public Usuario(int idUsuario, String nombreUsuario, String apellidoUsuario) {
         this.idUsuario = idUsuario;
-        this.nombreUsuario = nombreUsuario;
-        this.apellidoUsuario = apellidoUsuario;
+        this.usuario = nombreUsuario;
+        this.contrasenia = apellidoUsuario;
     }
 
     public int getIdUsuario() {
         return idUsuario;
     }
 
-    public String getNombreUsuario() {
-        return nombreUsuario;
+    public String getUsuario() {
+        return usuario;
     }
 
-    public String getApellidoUsuario() {
-        return apellidoUsuario;
+    public String getPassword() {
+        return contrasenia;
     }
 
     @Override
@@ -41,8 +41,8 @@ public class Usuario {
     public String toString() {
         return "Usuario{" +
                 "idUsuario=" + idUsuario +
-                ", nombreUsuario='" + nombreUsuario + '\'' +
-                ", apellidoUsuario='" + apellidoUsuario + '\'' +
+                ", usuario='" + usuario + '\'' +
+                ", contrasenia='" + contrasenia + '\'' +
                 '}';
     }
 
